@@ -419,8 +419,11 @@ textarea{
 }
 
 @media (max-width: 600px) {
+
+    /* ----- Navigation ----- */
     nav {
         flex-direction: column;
+        text-align: center;
         padding: 10px;
     }
 
@@ -446,8 +449,27 @@ textarea{
         box-sizing: border-box;
         margin-top: 8px;
     }
-}
 
+    /* ----- General ----- */
+    main {
+        width: 95%;
+        padding: 10px;
+    }
+
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    /* ----- Footer ----- */
     footer {
         flex-direction: column;
         text-align: center;
@@ -482,6 +504,7 @@ textarea{
         padding: 10px 0 0;
     }
 
+    /* ----- Menu page ----- */
     #breakfast,
     #lunch,
     #dinner,
@@ -506,3 +529,4 @@ textarea{
         width: 100%;
         font-size: 14px;
     }
+}

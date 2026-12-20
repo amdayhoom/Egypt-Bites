@@ -1,0 +1,412 @@
+body{
+    margin: 0;
+}
+
+nav{
+    background-color: orange;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.logo{
+    font-size: 24px;
+    font-weight: black;
+    color: black;
+    text-decoration: underline;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+
+.right{
+    display: flex;
+    align-items: center;
+}
+
+
+ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 21px;
+    gap: 50px;
+}
+
+.first-section{
+    background-color: #f5f5f5;
+    padding: 200px 20px;
+    text-align: center;
+    color: orange;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('a.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.first-section h1{
+    margin: 0;
+    font-size: 36px;
+    color: orange;
+}
+.btn{
+    color: orange;
+}
+
+.second-section{
+    background-color: #f5f5f5;
+    padding: 200px 20px;
+    text-align: left;
+    color: orange;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('tables.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.second-section h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.second-section p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: orange;
+}
+.third-section{
+    background-color: #f5f5f5;
+    padding: 200px 20px;
+    text-align: right;
+    color: orange;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('egypt.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.third-section h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.third-section p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: orange;
+}
+.fourth-section{
+    background-color: #f5f5f5;
+    padding: 200px 20px;
+    text-align: left;
+    color: orange;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('Experience.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.fourth-section h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.fourth-section p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: orange;
+}
+.fifth-section{
+    background-color: #f5f5f5;
+    padding: 200px 20px;
+    text-align: center;
+    color: orange;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('egyptian-food.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.fifth-section h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.fifth-section p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: orange;
+}
+footer{
+    background-color: black;
+    text-align: left;
+    color: white;
+    display: flex;
+}
+footer p{
+    margin: 0;
+    font-size: 14px;
+}
+.footer-left{
+    color: white;
+    text-decoration: none;
+    flex: 1;
+    background-color: orange;
+    margin-right: 10px;
+    padding: 10px;
+}
+.footer-right {
+    color: orange;
+    text-decoration: none;
+    margin-left: 10px;
+    flex: 1;
+    margin-right: 10px;
+}
+.footer-right a{
+    color: orange;
+    text-decoration: none;
+}
+body{
+    margin: 0;
+    font-family: serif, sans-serif;
+}
+select  {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background-color: white;
+    color: orange;
+}
+input[type="text"], input[type="email"], input[type="password"], select, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    background-color: white;
+}
+textarea{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: white;
+}
+.rating-form {
+    color:rgb(25, 26, 25);
+    width: 100%;
+    box-sizing: border-box;   /* so the 70px padding doesn't push it past 100% */
+    margin: 0;
+    padding: 70px;
+    background-color: #ccc;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;   /* optional: image stays still while scrolling */
+    min-height: 100vh;
+}
+
+.stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+.stars input[type="radio"] {
+    display: none;
+}
+.stars label {
+    font-size: 30px;
+    color: gray;
+    cursor: pointer;
+}
+.stars input:checked ~ label,
+.stars label:hover,
+.stars label:hover ~ label {
+    color: orange;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    border: 2px solid orange;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.box h2 {
+    margin: 0;
+    font-size: 18px;
+    color: orange;
+    margin-top: 10px;
+}
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.row .box {
+    flex: 1;
+}
+.faq-section {
+    padding: 50px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+.faq-section h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: orange;
+}
+.about-us-page {
+    background-image: url('egypt-bites1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.thank-you-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.thank-you {
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 50px;
+    color: orange;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('a.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* breakfast */
+#breakfast {
+    background-color: #fff7ed;
+    color: #9a3412;
+    padding: 20px;
+    border: 2px solid #fdba74;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* lunch */
+#lunch {
+    background-color: #f4c508;
+    color: #92400e;
+    padding: 20px;
+    border: 2px solid #fcd34d;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* dinner */
+#dinner {
+    background-color: #fef2f2;
+    color: #991b1b;
+    padding: 20px;
+    border: 2px solid #fca5a5;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* desserts */
+#desserts {
+    background-color: #fdf2f8;
+    color: #9d174d;
+    padding: 20px;
+    border: 2px solid #f9a8d4;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* drinks */
+#drinks {
+    background-color: #eff6ff;
+    color: #1e40af;
+    padding: 20px;
+    border: 2px solid #93c5fd;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* KIDS MENU */
+#kids-menu {
+    background-color: #f0fdf4;
+    color: #166534;
+    padding: 20px;
+    border: 2px solid #86efac;
+    border-radius: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* no results in search engine */
+#no-results {
+    width: 100%;
+    text-align: center;
+    color: #ee0b12;
+    font-size: 60px;
+    font-weight: bold;
+    padding: 30px;
+    display: none;
+}
+
+/* reservation css */ 
+#reservationForm * {
+    box-sizing: border-box;
+}
+
+/* reservation css */
+#reservationForm * {
+    box-sizing: border-box;
+}
+
+#reservationForm input[type="text"],
+#reservationForm input[type="tel"],
+#reservationForm input[type="email"],
+#reservationForm input[type="date"],
+#reservationForm input[type="number"],
+#reservationForm select,
+#reservationForm textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #191818;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#reservation { background: url('Egypt Restarunt.jpg') center / cover no-repeat fixed; color: orange; }
+#menu { background: url('Restarunt1.jpg') center / cover no-repeat fixed; }

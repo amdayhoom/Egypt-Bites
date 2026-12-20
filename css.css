@@ -414,6 +414,7 @@ textarea{
 /* Tablets and small laptops */
 
 @media (max-width: 600px) {
+
     nav {
         flex-direction: column;
         padding: 10px;
@@ -442,6 +443,28 @@ textarea{
         margin-top: 8px;
     }
 
+    /* Make menu sections fit mobile screens */
+    #breakfast,
+    #lunch,
+    #dinner,
+    #desserts,
+    #drinks,
+    #kids-menu {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    /* Customize menu images */
+    #menu section img {
+        width: 100%;
+        max-width: 280px;
+        height: 180px;
+        object-fit: cover;
+        display: block;
+        margin: 15px auto;
+        border-radius: 10px;
+    }
 
     footer {
         flex-direction: column;
@@ -476,14 +499,4 @@ textarea{
         gap: 8px 20px;
         padding: 10px 0 0;
     }
-    /* Menu images */
-    section img {
-        width: 100%;
-        max-width: 300px;
-        height: 200px;
-        object-fit: cover;
-        display: block;
-        margin: 15px auto;
-        border-radius: 10px;
-    }
-    }
+}

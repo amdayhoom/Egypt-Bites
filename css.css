@@ -412,11 +412,6 @@ textarea{
 #menu { background: url('Restarunt1.jpg') center / cover no-repeat fixed; }
 
 /* Tablets and small laptops */
-@media (max-width: 992px) {
-    main {
-        width: 90%;
-    }
-}
 
 @media (max-width: 600px) {
     nav {
@@ -480,5 +475,15 @@ textarea{
         justify-content: center;
         gap: 8px 20px;
         padding: 10px 0 0;
+    }
+    /* Menu images */
+    section img {
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+        margin: 15px auto;
+        border-radius: 10px;
     }
     }

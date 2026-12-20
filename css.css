@@ -412,9 +412,29 @@ textarea{
 #menu { background: url('Restarunt1.jpg') center / cover no-repeat fixed; }
 
 /* Tablets and small laptops */
-@media (max-width: 992px) {
-    main {
-        width: 90%;
+@media (min-width: 601px) {
+    #breakfast,
+    #lunch,
+    #dinner,
+    #desserts,
+    #drinks,
+    #kids-menu {
+        width: 50%;
+        padding: 20px;
+    }
+
+    #menu section img {
+        width: 250px !important;
+        height: 250px !important;
+        max-width: none;
+        aspect-ratio: auto;
+        object-fit: fill;
+        border-radius: 0;
+    }
+
+    #menu section table {
+        width: auto;
+        font-size: medium;
     }
 }
 

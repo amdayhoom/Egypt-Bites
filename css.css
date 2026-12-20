@@ -446,7 +446,7 @@ textarea{
         box-sizing: border-box;
         margin-top: 8px;
     }
-}
+
 
     footer {
         flex-direction: column;
@@ -480,4 +480,5 @@ textarea{
         justify-content: center;
         gap: 8px 20px;
         padding: 10px 0 0;
+    }
     }

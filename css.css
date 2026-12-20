@@ -412,38 +412,15 @@ textarea{
 #menu { background: url('Restarunt1.jpg') center / cover no-repeat fixed; }
 
 /* Tablets and small laptops */
-@media (min-width: 601px) {
-    #breakfast,
-    #lunch,
-    #dinner,
-    #desserts,
-    #drinks,
-    #kids-menu {
-        width: 50%;
-        padding: 20px;
-    }
-
-    #menu section img {
-        width: 250px !important;
-        height: 250px !important;
-        max-width: none;
-        aspect-ratio: auto;
-        object-fit: fill;
-        border-radius: 0;
-    }
-
-    #menu section table {
-        width: auto;
-        font-size: medium;
+@media (max-width: 992px) {
+    main {
+        width: 90%;
     }
 }
 
 @media (max-width: 600px) {
-
-    /* ----- Navigation ----- */
     nav {
         flex-direction: column;
-        text-align: center;
         padding: 10px;
     }
 
@@ -469,27 +446,8 @@ textarea{
         box-sizing: border-box;
         margin-top: 8px;
     }
+}
 
-    /* ----- General ----- */
-    main {
-        width: 95%;
-        padding: 10px;
-    }
-
-    h1 { font-size: 24px; }
-    h2 { font-size: 20px; }
-
-    img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    table {
-        width: 100%;
-        font-size: 14px;
-    }
-
-    /* ----- Footer ----- */
     footer {
         flex-direction: column;
         text-align: center;
@@ -523,30 +481,3 @@ textarea{
         gap: 8px 20px;
         padding: 10px 0 0;
     }
-
-    /* ----- Menu page ----- */
-    #breakfast,
-    #lunch,
-    #dinner,
-    #desserts,
-    #drinks,
-    #kids-menu {
-        width: 90%;
-        box-sizing: border-box;
-        padding: 15px;
-    }
-
-    #menu section img {
-        width: 100% !important;
-        max-width: 250px;
-        height: auto !important;
-        aspect-ratio: 1 / 1;
-        object-fit: cover;
-        border-radius: 8px;
-    }
-
-    #menu section table {
-        width: 100%;
-        font-size: 14px;
-    }
-}

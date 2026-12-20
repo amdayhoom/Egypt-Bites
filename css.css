@@ -420,38 +420,32 @@ textarea{
     }
 }
 
-/* Mobile phones */
 @media (max-width: 600px) {
     nav {
         flex-direction: column;
-        text-align: center;
-    }
-
-    nav ul {
-        flex-direction: column;
-        padding: 0;
-    }
-
-    main {
-        width: 95%;
         padding: 10px;
     }
 
-    h1 { font-size: 24px; }
-    h2 { font-size: 20px; }
-
-    img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    table {
+    .right {
         width: 100%;
-        font-size: 14px;
+        justify-content: center;
     }
 
-    footer {
-        flex-direction: column;
-        text-align: center;
+    nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        padding: 8px 0;
+    }
+
+    nav a {
+        margin-right: 0;
+    }
+
+    nav input.search {
+        width: 100%;
+        box-sizing: border-box;
+        margin-top: 8px;
     }
 }

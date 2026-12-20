@@ -481,3 +481,28 @@ textarea{
         gap: 8px 20px;
         padding: 10px 0 0;
     }
+
+    #breakfast,
+    #lunch,
+    #dinner,
+    #desserts,
+    #drinks,
+    #kids-menu {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 15px;
+    }
+
+    #menu section img {
+        width: 100% !important;
+        max-width: 250px;
+        height: auto !important;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    #menu section table {
+        width: 100%;
+        font-size: 14px;
+    }
